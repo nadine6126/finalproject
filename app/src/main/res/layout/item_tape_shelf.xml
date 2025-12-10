@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <!-- OUTER CASSETTE SHAPE -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:background="@drawable/bg_tape_outer"
+        android:padding="14dp">
+
+        <!-- INNER COLOR PANEL -->
+        <RelativeLayout
+            android:id="@+id/panelColor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_tape_inner">
+
+            <!-- REEL LEFT -->
+            <View
+                android:id="@+id/reelLeft"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:background="@drawable/bg_tape_reel"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"/>
+
+            <!-- REEL RIGHT -->
+            <View
+                android:id="@+id/reelRight"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:background="@drawable/bg_tape_reel"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="10dp"/>
+
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/tvTapeTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="Tape Title"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#3C2F2F"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+            <!-- DATE -->
+            <TextView
+                android:id="@+id/tvTapeDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="12dp"
+                android:layout_centerHorizontal="true"
+                android:text="06 Dec 2025"
+                android:textSize="12sp"
+                android:textColor="#6A5A4B"/>
+
+            <!-- DETAIL BUTTON -->
+            <ImageView
+                android:id="@+id/btnTapeMore"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginEnd="6dp"
+                android:layout_marginBottom="6dp"
+                android:src="@drawable/ic_more_vert"
+                android:padding="6dp"
+                app:tint="#4A3B32"/>
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

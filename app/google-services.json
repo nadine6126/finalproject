@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778655460014",
+    "project_id": "re-memoria-app",
+    "storage_bucket": "re-memoria-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778655460014:android:a2444e5a057c9d01c71b3f",
+        "android_client_info": {
+          "package_name": "com.example.finalproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpmblnZoYgZZtXXTaNkjOfK1pS5SCIT9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

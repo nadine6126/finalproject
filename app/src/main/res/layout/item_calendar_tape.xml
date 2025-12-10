@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="48dp"
+    android:layout_height="48dp"
+    app:cardBackgroundColor="@color/paper_cream"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="2dp"
+    app:cardUseCompatPadding="true">
+
+    <!-- REEL KIRI -->
+    <View
+        android:id="@+id/reelLeft"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_gravity="start|top"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_tape_reel" />
+
+    <!-- REEL KANAN -->
+    <View
+        android:id="@+id/reelRight"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_gravity="end|top"
+        android:layout_marginEnd="6dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_tape_reel" />
+
+    <!-- NOMOR TANGGAL -->
+    <TextView
+        android:id="@+id/tvDayNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="14"
+        android:textColor="#3C2F2F"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</androidx.cardview.widget.CardView>

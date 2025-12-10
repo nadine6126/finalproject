@@ -1,0 +1,10 @@
+<!-- res/drawable/bg_profile_circle.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <solid android:color="#F3EAD1" /> <!-- paper cream -->
+
+    <stroke
+        android:width="2dp"
+        android:color="#C9B79E"/> <!-- old gold -->
+</shape>

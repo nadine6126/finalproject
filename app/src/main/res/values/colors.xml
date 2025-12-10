@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vintage_background">#F5EAD6</color>
+    <color name="dark_graphite">#2B2B2B</color>
+    <color name="warm_yellow">#E2C46D</color>
+    <color name="retro_metal_grey">#C7C6C3</color>
+
+    <!-- tambahan warna untuk kaset -->
+    <color name="wood_brown">#6B4A32</color>
+    <color name="muted_olive">#9CA681</color>
+    <color name="paper_cream">#F3EAD1</color>
+    <color name="deep_brown">#3C2F2F</color>
+    <color name="brick_red">#8A3B34</color>
+    <color name="tape_gold">#C9B79E</color>
+    <color name="tape_teal">#527A7A</color>
+    <color name="tape_olive">#7D8B5E</color>
+    <color name="tape_red">#A65A43</color>
+    <color name="text_primary">#3A312A</color>
+    <color name="text_secondary">#8C7E6A</color>
+    <color name="fab_wax_red">#9E3A3A</color>
+    <color name="player_bg">#E6D9C8</color> <!-- warm paper brown -->
+    <color name="tape_default">#D9CAB3</color>   <!-- atau warna apapun -->
+
+
+
+
+</resources>
